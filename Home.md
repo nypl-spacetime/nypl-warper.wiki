@@ -4,30 +4,30 @@
 
 ## New features since rails 2.3 version
 
-Reversion button for admins.
+### Reversion button for admins.
 
-Patching and upgrading application
+### Patching and upgrading application
 
-Freeze site to all updates and Site-wide Alerting
+### Freeze site to all updates and Site-wide Alerting
 
-Import all new maps via button or cron
+### Import all new maps via button or cron
 
-Surfacing date metadata
+### Surfacing date metadata
 
-Add year metadata to maps search with year. yearslider
+### Add year metadata to maps search with year. yearslider
 
-Bot detection, lockdown of activity
+### Bot detection, lockdown of activity
 
-Nypl database backups
+### Nypl database backups
 
-Publish maps/layers to s3
+### Publish maps/layers to s3
 
-Inset maps
+### Inset maps
 
-Increased user activity visibility
+### Increased user activity visibility
 
-Search by text
+### Search by text
 
-Social Authentication
+### Social Authentication
 
-Admin page
+### Admin page
