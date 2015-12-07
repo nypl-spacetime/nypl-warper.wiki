@@ -1,6 +1,28 @@
 # NYPL warper wiki
 
+### Quick login/changes to server
 
+Basic access to the server:
+
+```bash
+ssh entropy@maps.nypl.org
+[password]
+sudo su - warper
+[password]
+cd /home/warper/nypl-warper/nypl-warper
+```
+
+Enter the Rails console:
+
+`RAILS_ENV=production rails c`
+
+If changes to the code need to be deployed:
+
+```bash
+git pull nypl master
+touch tmp/restart.txt
+sudo service apache2 restart
+```
 
 ## New features since rails 2.3 version
 
